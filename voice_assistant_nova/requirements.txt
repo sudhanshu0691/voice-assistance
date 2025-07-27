@@ -1,0 +1,10 @@
+pyttsx3
+SpeechRecognition
+wolframalpha
+randfacts
+pyjokes
+wikipedia
+selenium
+requests
+--index-url https://pypi.org/simple
+random2
