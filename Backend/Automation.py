@@ -27,8 +27,9 @@ if GroqAPIKey:
     client = Groq(api_key=GroqAPIKey)
 
 professional_responses = [
-    "Your satisfaction is my top priority; feel free to reach out if there's anything else I can help you with.",
-    "I'm at your service for any additional questions or support you may need—don't hesitate to ask.",
+    "Of course. If you need anything else, just let me know.",
+    "I'm here to help. What else can I do for you?",
+    "Done. Is there anything else on your mind?",
 ]
 
 messages = []
